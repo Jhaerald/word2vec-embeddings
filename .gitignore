@@ -1,0 +1,5 @@
+venv_gensim/
+venv/
+__pycache__/
+*.model
+.vscode/
